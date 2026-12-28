@@ -1,0 +1,334 @@
+
+/* ===== Main Page ===== */
+.saved-page {
+  min-height: 100vh;
+  background: #f3f6fc;
+  padding: 55px 7%;
+  color: #14264d;
+  font-family: inherit;
+}
+
+.saved-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Header Section ===== */
+.saved-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 38px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #dce4f1;
+}
+
+.saved-eyebrow {
+  display: inline-block;
+  color: #315ca8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.saved-header h1 {
+  color: #0b1f4d;
+  font-size: 34px;
+  font-weight: 750;
+  margin: 0 0 10px;
+}
+
+.saved-header p {
+  color: #64748b;
+  font-size: 15px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ===== Saved Jobs Count ===== */
+.saved-count {
+  min-width: 125px;
+  background: #0b1f4d;
+  color: white;
+  padding: 17px 23px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  box-shadow: 0 5px 15px rgba(11, 31, 77, 0.15);
+}
+
+.saved-count strong {
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.saved-count span {
+  font-size: 12px;
+  color: #dbeafe;
+}
+
+/* ===== Jobs Grid ===== */
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* ===== Job Card ===== */
+.saved-card {
+  background: #ffffff;
+  border: 1px solid #e0e7f2;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(11, 31, 77, 0.05);
+  transition: all 0.25s ease;
+}
+
+.saved-card:hover {
+  transform: translateY(-5px);
+  border-color: #9bb7e5;
+  box-shadow: 0 12px 28px rgba(11, 31, 77, 0.11);
+}
+
+/* ===== Card Top ===== */
+.saved-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.saved-company-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #e8effb;
+  color: #123477;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  font-weight: 750;
+}
+
+/* ===== Remove Button ===== */
+.saved-remove {
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+  padding: 8px 15px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.saved-remove:hover:not(:disabled) {
+  background: #be123c;
+  color: white;
+}
+
+.saved-remove:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Job Information ===== */
+.saved-card h2 {
+  color: #0b1f4d;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.saved-company {
+  color: #315ca8;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 20px;
+}
+
+/* ===== Job Details ===== */
+.saved-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.saved-details span {
+  background: #f1f5fb;
+  color: #405577;
+  padding: 8px 11px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== Category Tag ===== */
+.saved-tags {
+  margin-bottom: 22px;
+}
+
+.saved-tags span {
+  display: inline-block;
+  background: #e5edfb;
+  color: #173b78;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* ===== Card Footer ===== */
+.saved-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #e8edf5;
+  padding-top: 17px;
+}
+
+.saved-card-footer > span {
+  color: #8491a5;
+  font-size: 12px;
+}
+
+/* ===== Explore Jobs Button ===== */
+.saved-view-button {
+  background: #123477;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.saved-view-button:hover {
+  background: #0b1f4d;
+  transform: translateX(2px);
+}
+
+/* ===== Empty State ===== */
+.saved-empty {
+  background: #ffffff;
+  border: 1px solid #e0e7f2;
+  border-radius: 16px;
+  padding: 65px 25px;
+  text-align: center;
+  max-width: 650px;
+  margin: 45px auto;
+  box-shadow: 0 5px 20px rgba(11, 31, 77, 0.05);
+}
+
+.saved-empty-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #e8effb;
+  color: #123477;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  margin: 0 auto 20px;
+}
+
+.saved-empty h2 {
+  color: #0b1f4d;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.saved-empty p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 440px;
+  margin: 0 auto 23px;
+}
+
+.saved-empty button {
+  background: #123477;
+  color: white;
+  border: none;
+  padding: 12px 23px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.saved-empty button:hover {
+  background: #0b1f4d;
+}
+
+/* ===== Error Message ===== */
+.saved-error {
+  background: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+  border-radius: 9px;
+  padding: 13px 17px;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+/* ===== Loading ===== */
+.saved-loading {
+  text-align: center;
+  color: #123477;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 60px 20px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 850px) {
+  .saved-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-page {
+    padding: 40px 5%;
+  }
+}
+
+@media (max-width: 550px) {
+  .saved-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .saved-header h1 {
+    font-size: 27px;
+  }
+
+  .saved-count {
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px 17px;
+  }
+
+  .saved-count strong {
+    font-size: 20px;
+  }
+
+  .saved-card {
+    padding: 19px;
+  }
+
+  .saved-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
